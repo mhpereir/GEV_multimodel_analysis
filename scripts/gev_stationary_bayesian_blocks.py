@@ -85,6 +85,8 @@ data_yearly_cesm_labels   = np.concatenate([np.full_like(TX1y_normalized_cesm[sc
 data_block_canesm_labels  = np.concatenate([np.full_like(TX1y_block_canesm[scen], i, dtype=int) for i, scen in enumerate(time_period)])
 data_block_cesm_labels    = np.concatenate([np.full_like(TX1y_block_cesm[scen], i, dtype=int) for i, scen in enumerate(time_period)])
 
+print(data_yearly_cesm_labels)
+
 # Define colors for each time period
 colors_block_canesm  = [color_period[label] for label in data_block_canesm_labels]
 colors_yearly_canesm = [color_period[label] for label in data_yearly_canesm_labels]
@@ -123,7 +125,7 @@ for i in range(0, len(time_period)):
     ax.plot(TX1y_analysis_cesm[time_period[i]].year, TX1y_normalized_cesm[time_period[i]].mean(dim='member_id') + offset, color=color_period[i], linestyle='--')
     ax.fill_between(TX1y_analysis_cesm[time_period[i]].year, TX1y_normalized_cesm[time_period[i]].quantile(0.05, dim='member_id') + offset, TX1y_normalized_cesm[time_period[i]].quantile(0.95, dim='member_id') + offset, color=color_period[i], alpha=0.2)
 
-ax.set_title('CanESM5 TX1y Time Series')
+ax.set_title('CESM TX1y Time Series')
 
 ax.set_ylabel('Temperature [C]')
 ax.set_xlabel('Year')
@@ -317,6 +319,35 @@ ax.set_ylabel('Return Period [years]')
 ax.set_title('Return Period Curves')
 ax.legend()
 fig.savefig(path_to_plots + 'GEV_return_periods_CESM2.png', dpi=300)
+plt.close(fig)
+
+
+
+
+# Plot return levels vs return period for both fits
+fig, ax = plt.subplots(figsize=(10, 5), tight_layout=True)
+ax.scatter(rl_empirical_y_cesm, rp_empirical_y_cesm,          alpha=0.4, s=5, c=colors_yearly_cesm, label='Empirical Yearly Block')
+
+# ax.scatter(rl_empirical_b_cesm, rp_empirical_b_per_anum_cesm, alpha=0.4, s=5, color='red',  label='Empirical Decadal Block')
+
+ax.plot(rl_y_cesm, rp_y, label='Yearly Block', color='C0')
+ax.fill_betweenx(rp_y, lower_bound_y_cesm, upper_bound_y_cesm, alpha=0.3, color='C0')
+
+# ax.plot(rl_b_cesm, rp_b_per_anum, label='Decadal Block', color='C1')
+# ax.fill_betweenx(rp_b_per_anum, lower_bound_b_cesm, upper_bound_b_cesm, alpha=0.3, color='C1')
+
+ax.set_xlim([loc_mean_b_cesm, np.max(data_yearly_cesm)])
+ax.set_ylim([1, len(data_yearly_cesm)])        # Set y-axis limits
+
+ax.grid(True)
+
+ax.set_yscale('log')          # Log scale for return period
+ax.invert_yaxis()             # Invert axis so high return period is at bottom
+ax.set_xlabel('TX1yr [C]')
+ax.set_ylabel('Return Period [years]')
+ax.set_title('Return Period Curves')
+ax.legend()
+fig.savefig(path_to_plots + 'GEV_return_periods_CESM2_colored.png', dpi=300)
 plt.close(fig)
 
 print("Done.")

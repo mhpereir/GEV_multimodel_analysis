@@ -1,0 +1,725 @@
+[src] Package initialized. Version: 0.1.0
+Loading and processing data...
+--- Processing CanESM5 ---
+	 Opening historical TX1yr Data
+	 Opening historical TX1yr Data
+	 Opening ssp119 TX1yr Data
+	 Opening ssp126 TX1yr Data
+	 Opening ssp245 TX1yr Data
+	 Opening ssp370 TX1yr Data
+	 Opening ssp585 TX1yr Data
+Fitting GEV for historical...
+Fitting GEV for ssp119...
+Fitting GEV for ssp126...
+Fitting GEV for ssp245...
+Fitting GEV for ssp370...
+Fitting GEV for ssp585...
+Waiting for GEV fits to complete...
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      15        9.94      0:05:01   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.80      0:05:06   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.28      15        9.80      0:05:06   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.28      15        9.75      0:05:07   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.29      15        10.33     0:04:50   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        9.67      0:05:09   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.23      15        9.86      0:05:04   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.24      15        9.63      0:05:11   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    1         0.27      15        9.76      0:05:07   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        9.56      0:05:13   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      11        10.12     0:04:56   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.26      7         9.52      0:05:15   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      15        9.53      0:05:14   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.29      15        10.13     0:04:55   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.23      15        9.63      0:05:11   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.24      15        9.39      0:05:19   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      7         10.09     0:04:57   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.23      15        9.44      0:05:17   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      15        10.02     0:04:59   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    1         0.27      15        9.32      0:05:21   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      7         9.52      0:05:14   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.24      7         9.15      0:05:27   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.24      15        9.41      0:05:18   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      7         9.08      0:05:30   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      1         9.25      0:05:24   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        10.62     0:04:42   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      15        9.19      0:05:26   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.28      0:05:23   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      7         9.50      0:05:15   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.13      0:05:28   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      15        9.11      0:05:29   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      11        9.68      0:05:09   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    2         0.26      7         8.78      0:05:41   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    2         0.26      15        7.79      0:06:24   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.18      15        8.38      0:05:57   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.26      15        7.48      0:06:40   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.29      7         9.34      0:05:21   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.23      15        9.58      0:05:13   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      7         9.26      0:05:23   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.29      15        9.70      0:05:09   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.24      7         9.34      0:05:21   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      7         9.59      0:05:12   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.29      15        9.07      0:05:30   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.24      15        9.81      0:05:05   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      15        9.51      0:05:15   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.23      15        9.72      0:05:08   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      7         9.18      0:05:26   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.29      3         9.35      0:05:20   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      7         9.74      0:05:07   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.53      0:05:14   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      15        9.21      0:05:25   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.58      0:05:13   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    1         0.23      15        9.51      0:05:15   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.28      7         9.92      0:05:02   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.28      7         9.78      0:05:06   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        9.55      0:05:13   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.24      15        9.46      0:05:17   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.52      0:05:15   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      7         9.33      0:05:21   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        9.22      0:05:25   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      15        8.29      0:06:01   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.29      15        9.00      0:05:33   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      7         8.72      0:05:44   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      7         10.21     0:04:53   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      15        8.70      0:05:44   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        9.31      0:05:22   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    1         0.25      7         9.70      0:05:09   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    1         0.18      15        8.21      0:06:05   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.28      15        9.08      0:05:30   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.26      7         10.31     0:04:50   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.25      3         9.34      0:05:20   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    1         0.25      15        9.32      0:05:21   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.29      7         9.33      0:05:21   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      7         9.51      0:05:15   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.27      15        9.63      0:05:11   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.24      15        9.17      0:05:26   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.30      15        9.49      0:05:15   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        9.66      0:05:10   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    1         0.25      15        9.67      0:05:10   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.30      7         9.32      0:05:21   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      15        8.64      0:05:47   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.22      15        8.94      0:05:35   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.29      15        8.77      0:05:41   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    1         0.25      15        9.56      0:05:13   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.22      15        8.96      0:05:34   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.22      7         9.90      0:05:02   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.28      15        9.77      0:05:07   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.29      7         10.22     0:04:53   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    1         0.25      7         9.63      0:05:11   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.24      15        9.52      0:05:14   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.23      7         9.05      0:05:31   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.22      15        7.98      0:06:15   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    2         0.28      15        9.22      0:05:25   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    1         0.26      15        8.83      0:05:39   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.30      15        9.36      0:05:20   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.25      15        9.96      0:05:01   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.28      15        10.11     0:04:56   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.29      3         10.06     0:04:58   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    2         0.25      31        8.47      0:05:54   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    2         0.22      15        8.52      0:05:52   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      15        9.97      0:05:00   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      7         9.67      0:05:10   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    2         0.20      15        7.65      0:06:32   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.28      15        9.03      0:05:32   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.24      15        9.36      0:05:20   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.28      7         8.10      0:06:10   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    2         0.25      15        9.65      0:05:10   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    1         0.16      31        8.05      0:06:12   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    0         0.26      15        12.53     0:03:59   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.27      15        13.86     0:03:36   0:00:00   
+                                                  draws/s                       
+                                                                                
+                                                                                
+                              Step      Grad      Sampli…                       
+  Progre…   Draws   Diverg…   size      evals     Speed     Elapsed   Remaini…  
+ ────────────────────────────────────────────────────────────────────────────── 
+  ━━━━━━━   3000    1         0.26      3         11.34     0:04:24   0:00:00   
+                                                  draws/s                       
+  ━━━━━━━   3000    0         0.28      15        13.35     0:03:44   0:00:00   
+                                                  draws/s                       
+                                                                                
+historical-1896.5
+historical-1906.5
+historical-1936.5
+historical-1886.5
+historical-1976.5
+historical-1946.5
+historical-1966.5
+historical-1866.5
+historical-1986.5
+ssp119-2019.5
+historical-2006.5
+historical-1926.5
+historical-1856.5
+historical-1876.5
+historical-1956.5
+historical-1916.5
+ssp119-2029.5
+historical-1996.5
+ssp119-2049.5
+ssp119-2039.5
+ssp119-2069.5
+ssp119-2059.5
+ssp126-2029.5
+ssp119-2079.5
+ssp126-2039.5
+ssp126-2019.5
+ssp126-2049.5
+ssp245-2029.5
+ssp126-2089.5
+ssp126-2069.5
+ssp119-2089.5
+ssp126-2079.5
+ssp245-2019.5
+ssp126-2059.5
+ssp245-2039.5
+ssp245-2049.5
+ssp245-2059.5
+ssp245-2089.5
+ssp370-2029.5
+ssp370-2079.5
+ssp370-2019.5
+ssp370-2039.5
+ssp370-2069.5
+ssp585-2039.5
+ssp585-2029.5
+ssp245-2069.5
+ssp370-2089.5
+ssp585-2019.5
+ssp585-2059.5
+ssp370-2049.5
+ssp585-2049.5
+ssp245-2079.5
+ssp370-2059.5
+ssp585-2069.5
+ssp585-2079.5
+ssp585-2089.5
+(56, 4000)
+size of yearly_loc (56,)
+size of timebin_anom (56,)
+[23.41036105 23.40869014 23.40118059 ... 23.4251124  23.38373447
+ 23.25891727]
+[1.01416365 1.14226013 1.02731349 ... 1.08917956 1.06396383 1.02339966]
+[0.18669469 0.20141584 0.1902345  ... 0.15148588 0.15403449 0.14285838]
+[0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 2.58110607e-03 2.32299547e-02 1.01953690e-01
+ 3.41996555e-01 9.22745421e-01 2.00293831e+00 3.72840772e+00
+ 5.87330687e+00 7.30065853e+00 7.44907213e+00 6.28628384e+00
+ 4.01491050e+00 2.02487772e+00 8.67251641e-01 2.78759456e-01
+ 7.35615231e-02 5.16221215e-03 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00]
+[0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 4.14303572e-03 5.66214881e-02 3.17632738e-01 9.51517203e-01
+ 1.84365089e+00 2.68468715e+00 3.56301072e+00 4.91778340e+00
+ 6.29189024e+00 6.89677346e+00 5.95768536e+00 4.57529244e+00
+ 3.17770840e+00 1.76355220e+00 8.06510953e-01 2.78964405e-01
+ 8.28607144e-02 1.79531548e-02 4.14303572e-03 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00]
+[0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00 3.39390081e-03
+ 2.71512065e-02 1.86664544e-01 8.29808748e-01 2.55900121e+00
+ 6.77252906e+00 1.15036268e+01 1.31768199e+01 1.02054597e+01
+ 5.71872286e+00 2.27900439e+00 8.72232508e-01 1.52725536e-01
+ 1.52725536e-02 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00]
+Generating return period plots...
+(56,)
+(56, 4000)
+(56,)
+0.1950524374909919 23.376887314831354 1.0423370235490452
+
+0.1406119344338911 23.34157657479706 1.0272659067216774
+
+0.13795071273986895 23.383959354032843 0.9463893279478544
+
+0.18697542161795583 23.39084905249971 0.9933526025974276
+
+0.17864447702831013 23.354394748513513 1.0725202050451523
+
+0.11793056638301094 23.331898497234974 1.0113719265627372
+
+0.1434647038874561 23.359297818113625 1.0042077685568722
+
+0.18921844626039325 23.370295529143156 1.0513652094618773
+
+0.20695901684753648 23.39518386312208 1.0211410791394526
+
+0.18953611293474557 23.385031123950338 1.0163563577323658
+
+0.19259772590386373 23.368689121621756 1.0481510145643151
+
+0.21233960576135702 23.362024752321553 1.1074601553401533
+
+0.17048308559882736 23.36635331113841 1.0254708003120254
+
+0.135551782102203 23.36283354901203 0.9795925402398711
+
+0.2113366987069718 23.380521091826502 1.052210577168074
+
+0.1924694592259521 23.393496255428186 1.0021903039277844
+
+0.18310133314673838 23.398249198754566 0.983899824508336
+
+0.2016006054358965 23.38742895593464 1.0312323985718732
+
+0.22259605307327798 23.378170881172508 1.0802302272531774
+
+0.17040864419903773 23.336753060538406 1.1087282608561513
+
+0.21526268258790116 23.38606042749937 1.0436238801957352
+
+0.2183121651148983 23.395228335544665 1.0484946840564218
+
+0.19639852671273658 23.37944800024054 1.0321066182732521
+
+0.1644266981112229 23.401318255089013 0.9421550530663219
+
+0.17764360033175813 23.373521284387873 1.0174168874640837
+
+0.20269625365789154 23.348069214176295 1.1212041063247884
+
+0.19919985021077227 23.384603540798963 1.0295115146128437
+
+0.1867867894964659 23.38144042665115 1.0257365176949638
+
+0.19715814521350908 23.382703115414753 1.0336953904688826
+
+0.1536638685078246 23.39227813912418 0.9313516218311625
+
+0.18986461837891053 23.36221004322405 1.0725498443411152
+
+0.1574389867242419 23.407127795163987 0.9181353185253757
+
+0.19300684608917706 23.37076799374496 1.0521670091241349
+
+0.16888843654147825 23.380208328531218 1.0046255769445518
+
+0.15348879436885465 23.34137229624568 1.0691629130064983
+
+0.18337538551454333 23.390874855035733 0.9873535071844823
+
+0.1811772792940717 23.389046787864967 0.9902786934267939
+
+0.16743228044441855 23.372452385908467 1.010553938212424
+
+0.18641685466544666 23.378121235465333 1.0194282229229392
+
+0.22616986257699961 23.393452103158275 1.055519335952406
+
+0.2516638801379434 23.40482891126546 1.0701600600471322
+
+0.23193642301502032 23.41171935156593 1.0332082299200225
+
+0.24094292775938794 23.424143557359393 0.9985986918929628
+
+0.1667553822088002 23.373525736503993 1.0113397403669957
+
+0.22033427319022444 23.38497757730377 1.0707060453187833
+
+0.1999065311478117 23.409283573707963 0.9759810187254204
+
+0.16350661475509992 23.36317782048499 1.0212883558518344
+
+0.19806806793078005 23.393557999038638 1.009773232226619
+
+0.16705603409694048 23.37848045896618 0.9872225062380005
+
+0.21309604036406146 23.373041714005524 1.0900662025220558
+
+0.17204275053907334 23.411126163787955 0.9107752383665096
+
+0.23133916206544822 23.402158659684282 1.0466789035547674
+
+0.19144338755249 23.385606035579453 1.0223698105587324
+
+0.18718228817477658 23.408084513537773 0.9547922835797273
+
+0.16834488312849197 23.36962491999926 1.0123063126043494
+
+0.17637370343663264 23.357818657552592 1.0640848306806947
+
+Done.

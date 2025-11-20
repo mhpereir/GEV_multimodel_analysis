@@ -1,0 +1,294 @@
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 307 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 308 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 310 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 312 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 314 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 316 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 315 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 320 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 318 seconds.
+Initializing NUTS using adapt_diag...
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 322 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 329 seconds.
+Initializing NUTS using adapt_diag...
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 331 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 325 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 327 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Initializing NUTS using adapt_diag...
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 330 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 329 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 385 seconds.
+There were 4 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 401 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 321 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 324 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 321 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 331 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 316 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 327 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 315 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 326 seconds.
+Initializing NUTS using adapt_diag...
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 316 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 314 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 317 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 325 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 362 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 345 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 345 seconds.
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 365 seconds.
+There were 2 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 331 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 322 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 322 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 327 seconds.
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 316 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Initializing NUTS using adapt_diag...
+Multiprocess sampling (2 chains in 2 jobs)
+NUTS: [loc, scale, shape]
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 322 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 347 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 342 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 335 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 307 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 315 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 376 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 340 seconds.
+There were 3 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 321 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 298 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 354 seconds.
+There were 4 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 310 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 392 seconds.
+There were 2 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 370 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 373 seconds.
+There were 3 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 240 seconds.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
+Sampling 2 chains for 1_000 tune and 2_000 draw iterations (2_000 + 4_000 draws total) took 265 seconds.
+There were 1 divergences after tuning. Increase `target_accept` or reparameterize.
+We recommend running at least 4 chains for robust computation of convergence diagnostics
